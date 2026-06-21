@@ -1,0 +1,386 @@
+Connect to my GitHub repository:
+
+https://github.com/sanjarsmardt-design/website-v2.git
+
+Use the existing repository as the working project.
+
+I will upload:
+
+1. Company logo image
+2. Main hero/background image
+
+Use these uploaded images throughout the website instead of placeholders.
+
+====================================================
+COMPANY DETAILS
+====================================================
+
+Company Name:
+Australian Pressure Vessel Compliance Pty Ltd
+
+Business Name:
+APV Compliance
+
+Website:
+www.apvcompliance.com.au
+
+Industry:
+Pressure Vessel Compliance and Design Verification
+
+====================================================
+DESIGN REQUIREMENTS
+====================================================
+
+Create a premium engineering consultancy website.
+
+Style:
+
+- Technical
+- Professional
+- Clean
+- Trustworthy
+- Corporate
+- Similar quality to engineering consultancy websites
+
+Primary colors:
+
+Dark Blue:
+#002F6C
+
+Red:
+#D71920
+
+Background:
+White
+
+Typography:
+Modern sans-serif
+
+Use the uploaded logo throughout the website.
+
+Use the uploaded hero image on the home page.
+
+Fully responsive.
+
+Desktop, tablet and mobile compatible.
+
+Add subtle animations and hover effects.
+
+====================================================
+TECHNOLOGY
+====================================================
+
+Use:
+
+- Next.js (App Router)
+- TypeScript
+- Tailwind CSS
+- SEO optimized
+- Accessible UI
+- Reusable components
+
+====================================================
+SITE STRUCTURE
+====================================================
+
+Pages:
+
+1. Home
+2. About
+3. Services
+4. Blog
+5. Contact
+
+====================================================
+HOME PAGE
+====================================================
+
+Hero Section
+
+Headline:
+
+Pressure Vessel Compliance You Can Trust
+
+Subheading:
+
+Independent engineering review, design verification and compliance support for pressure vessels throughout Australia.
+
+Buttons:
+
+Get a Quote
+
+Contact Us
+
+Use the uploaded background image as the hero section image.
+
+----------------------------------------------------
+
+Why Choose APV Compliance
+
+- Independent technical assessment
+- Australian standards expertise
+- Practical engineering solutions
+- Fast turnaround
+- Responsive customer support
+
+----------------------------------------------------
+
+Services Overview
+
+Show cards for:
+
+- AS 4343 Hazard Level Calculations
+- AS 1210 Design Verification
+- WorkSafe Design Registration
+- MDR Review
+- Imported Equipment Compliance
+
+----------------------------------------------------
+
+Industries Served
+
+Cards:
+
+- HVAC
+- Chillers
+- Industrial Refrigeration
+- Food Processing
+- Pharmaceutical
+- Manufacturing
+
+----------------------------------------------------
+
+Recent Articles
+
+Show latest blog cards.
+
+----------------------------------------------------
+
+Call To Action Banner
+
+Need help with pressure vessel compliance?
+
+Contact APV Compliance today.
+
+====================================================
+ABOUT PAGE
+====================================================
+
+Title:
+
+About APV Compliance
+
+Content:
+
+Australian Pressure Vessel Compliance Pty Ltd provides independent engineering review and pressure vessel compliance services throughout Australia.
+
+Our expertise includes:
+
+• AS 4343 Hazard Level Assessments
+• AS 1210 Design Verification
+• WorkSafe Design Registration
+• MDR Review
+• Imported Equipment Compliance
+
+----------------------------------------------------
+
+Mission
+
+Helping manufacturers and owners achieve pressure vessel compliance with confidence.
+
+----------------------------------------------------
+
+Values
+
+- Integrity
+- Technical Excellence
+- Professionalism
+- Customer Focus
+
+----------------------------------------------------
+
+Why Choose Us
+
+Independent engineering review with practical industry experience.
+
+====================================================
+SERVICES PAGE
+====================================================
+
+Create cards for:
+
+----------------------------------------------------
+1. AS 4343 Hazard Level Calculations
+
+Hazard level assessment and classification in accordance with AS 4343.
+----------------------------------------------------
+
+2. AS 1210 Design Verification
+
+Independent review and verification of pressure vessel designs in accordance with AS 1210.
+----------------------------------------------------
+
+3. WorkSafe Design Registration
+
+Preparation and review of documentation supporting pressure equipment registration.
+----------------------------------------------------
+
+4. MDR Review
+
+Review of Manufacturer Data Reports and supporting documentation.
+----------------------------------------------------
+
+5. Imported Equipment Compliance
+
+Compliance assessment of imported pressure vessels and pressure equipment for Australian requirements.
+
+====================================================
+BLOG PAGE
+====================================================
+
+Create article cards with placeholder content:
+
+1. Why Pressure Vessel Codes Matter
+
+2. Understanding AS 4343 Hazard Levels
+
+3. AS 1210 versus ASME Section VIII Division 1
+
+4. Imported Pressure Vessel Compliance in Australia
+
+5. WorkSafe Registration Requirements
+
+Card layout with images and excerpts.
+
+====================================================
+CONTACT PAGE
+====================================================
+
+Display:
+
+Australian Pressure Vessel Compliance Pty Ltd
+
+Business Name:
+APV Compliance
+
+Website:
+www.apvcompliance.com.au
+
+Email:
+info@apvcompliance.com.au
+
+----------------------------------------------------
+
+Contact Form
+
+Fields:
+
+- Name
+- Company
+- Email
+- Phone
+- Service Required
+- Message
+
+Validate required fields.
+
+====================================================
+FAQ SECTION
+====================================================
+
+Add FAQ cards:
+
+What is AS 4343?
+
+What is AS 1210 design verification?
+
+When is WorkSafe registration required?
+
+Do imported pressure vessels require compliance review?
+
+What is an MDR review?
+
+====================================================
+HEADER
+====================================================
+
+Sticky navigation.
+
+Logo on left.
+
+Menu:
+
+Home
+About
+Services
+Blog
+Contact
+
+Add a red "Get a Quote" button.
+
+====================================================
+FOOTER
+====================================================
+
+Display:
+
+APV Compliance
+
+Australian Pressure Vessel Compliance Pty Ltd
+
+www.apvcompliance.com.au
+
+Quick links
+
+Social icons
+
+Copyright
+
+====================================================
+SEO
+====================================================
+
+Create metadata and page titles.
+
+Keywords:
+
+Pressure vessel compliance Australia
+
+AS 4343 hazard level
+
+AS 1210 design verification
+
+WorkSafe design registration
+
+MDR review
+
+Imported pressure vessel compliance
+
+Independent pressure vessel verification
+
+====================================================
+QUALITY REQUIREMENTS
+====================================================
+
+Use reusable components.
+
+Professional cards.
+
+Consistent dark blue, white and red branding.
+
+Run npm build and fix all errors.
+
+Commit changes to a new branch:
+
+feature/apv-compliance-website-v2
+
+Provide:
+
+1. Folder structure
+2. Files created
+3. Summary of changes
+4. Build status
+
+Do not use generic engineering stock images.
+
+Use the uploaded logo and hero image throughout the site.
